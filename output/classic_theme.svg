@@ -17,43 +17,43 @@
 
 <rect width="370" height="10" x="20" y="60" rx="5" ry="5" fill="#3D444D" />
 <g clip-path="url(#roundedClip)">
-	<rect x="20.000000" y="60" width="225.254000" height="10" fill="#00ADD8"> <title>Go 61.42%</title> </rect>
-	<rect x="247.254000" y="60" width="27.193000" height="10" fill="#000080"> <title>Lua 7.89%</title> </rect>
-	<rect x="276.447000" y="60" width="24.640000" height="10" fill="#e34c26"> <title>HTML 7.20%</title> </rect>
-	<rect x="303.087000" y="60" width="20.718000" height="10" fill="#663399"> <title>CSS 6.14%</title> </rect>
-	<rect x="325.805000" y="60" width="12.504000" height="10" fill="#89e051"> <title>Shell 3.92%</title> </rect>
-	<rect x="340.309000" y="60" width="10.506000" height="10" fill="#dea584"> <title>Rust 3.38%</title> </rect>
-	<rect x="352.815000" y="60" width="9.285000" height="10" fill="#fcb32c"> <title>MDX 3.05%</title> </rect>
-	<rect x="364.100000" y="60" width="3.587000" height="10" fill="#A97BFF"> <title>Kotlin 1.51%</title> </rect>
-	<rect x="369.687000" y="60" width="3.439000" height="10" fill="#c6538c"> <title>SCSS 1.47%</title> </rect>
-	<rect x="375.126000" y="60" width="2.958000" height="10" fill="#3572A5"> <title>Python 1.34%</title> </rect>
-	<rect x="380.084000" y="60" width="1.996000" height="10" fill="#00ADD8"> <title>Go Template 1.08%</title> </rect>
-		<rect x="384.080000" y="60" width="5.920000" height="10" fill="#ededed"> <title>Other 1.60%</title> </rect>
+	<rect x="20.000000" y="60" width="273.243000" height="10" fill="#00ADD8"> <title>Go 74.39%</title> </rect>
+	<rect x="295.243000" y="60" width="17.351000" height="10" fill="#000080"> <title>Lua 5.23%</title> </rect>
+	<rect x="314.594000" y="60" width="15.686000" height="10" fill="#e34c26"> <title>HTML 4.78%</title> </rect>
+	<rect x="332.280000" y="60" width="13.096000" height="10" fill="#663399"> <title>CSS 4.08%</title> </rect>
+	<rect x="347.376000" y="60" width="7.620000" height="10" fill="#89e051"> <title>Shell 2.60%</title> </rect>
+	<rect x="356.996000" y="60" width="6.288000" height="10" fill="#dea584"> <title>Rust 2.24%</title> </rect>
+	<rect x="365.284000" y="60" width="5.474000" height="10" fill="#fcb32c"> <title>MDX 2.02%</title> </rect>
+	<rect x="372.758000" y="60" width="1.700000" height="10" fill="#A97BFF"> <title>Kotlin 1.00%</title> </rect>
+	<rect x="376.458000" y="60" width="1.626000" height="10" fill="#c6538c"> <title>SCSS 0.98%</title> </rect>
+	<rect x="380.084000" y="60" width="1.293000" height="10" fill="#3572A5"> <title>Python 0.89%</title> </rect>
+	<rect x="383.377000" y="60" width="0.627000" height="10" fill="#00ADD8"> <title>Go Template 0.71%</title> </rect>
+		<rect x="386.004000" y="60" width="3.996000" height="10" fill="#ededed"> <title>Other 1.08%</title> </rect>
 </g>
 
 <circle cx="30" cy="105" r="6" fill="#00ADD8" />
-<text x="46" y="109" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Go</tspan> 61.42%</text>
+<text x="46" y="109" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Go</tspan> 74.39%</text>
 <circle cx="225" cy="105" r="6" fill="#000080" />
-<text x="241" y="109" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Lua</tspan> 7.89%</text>
+<text x="241" y="109" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Lua</tspan> 5.23%</text>
 <circle cx="30" cy="129" r="6" fill="#e34c26" />
-<text x="46" y="133" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>HTML</tspan> 7.2%</text>
+<text x="46" y="133" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>HTML</tspan> 4.78%</text>
 <circle cx="225" cy="129" r="6" fill="#663399" />
-<text x="241" y="133" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>CSS</tspan> 6.14%</text>
+<text x="241" y="133" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>CSS</tspan> 4.08%</text>
 <circle cx="30" cy="153" r="6" fill="#89e051" />
-<text x="46" y="157" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Shell</tspan> 3.92%</text>
+<text x="46" y="157" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Shell</tspan> 2.6%</text>
 <circle cx="225" cy="153" r="6" fill="#dea584" />
-<text x="241" y="157" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Rust</tspan> 3.38%</text>
+<text x="241" y="157" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Rust</tspan> 2.24%</text>
 <circle cx="30" cy="177" r="6" fill="#fcb32c" />
-<text x="46" y="181" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>MDX</tspan> 3.05%</text>
+<text x="46" y="181" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>MDX</tspan> 2.02%</text>
 <circle cx="225" cy="177" r="6" fill="#A97BFF" />
-<text x="241" y="181" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Kotlin</tspan> 1.51%</text>
+<text x="241" y="181" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Kotlin</tspan> 1%</text>
 <circle cx="30" cy="201" r="6" fill="#c6538c" />
-<text x="46" y="205" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>SCSS</tspan> 1.47%</text>
+<text x="46" y="205" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>SCSS</tspan> 0.98%</text>
 <circle cx="225" cy="201" r="6" fill="#3572A5" />
-<text x="241" y="205" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Python</tspan> 1.34%</text>
+<text x="241" y="205" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Python</tspan> 0.89%</text>
 <circle cx="30" cy="225" r="6" fill="#00ADD8" />
-<text x="46" y="229" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Go Template</tspan> 1.08%</text>
+<text x="46" y="229" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Go Template</tspan> 0.71%</text>
 <circle cx="225" cy="225" r="6" fill="#ededed" />
-<text x="241" y="229" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Other</tspan> 1.59%</text>
+<text x="241" y="229" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill="currentColor"><tspan>Other</tspan> 1.08%</text>
 
 </svg>
